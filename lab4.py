@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 model = models.resnet50(pretrained=True)
 model.eval()
 
-# Трансформації (підготовка зображення)
+# Трансформації 
 transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor(),
